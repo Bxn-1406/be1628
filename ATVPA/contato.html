@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <style>
+    
+body{
+background-color: hsla(175, 100%, 93%, 0.247);
+font-family: " Montserrat", sans-serif;
+line-height: 50%;
+text-align: center;
+ margin-top: 30px;
+ } 
+h1{
+ color: rgb(255, 255, 255);
+ font-size: 80px;
+background-color: rgb(0, 64, 241);
+ padding: 50px;
+letter-spacing: 2px;
+}
+h2{
+color: rgb(251, 253, 255);
+font-size: 26px;
+background-color: rgb(7, 85, 255);
+ padding: 20px;
+letter-spacing: 2px;
+}
+.jogos {
+  display: flex;
+  gap: 15px;
+justify-content: center
+flex-wrap: wrap;        
+}
+hr{
+color: rgb(255, 252, 252);
+}
+P{
+color: rgb(0, 174, 255);
+}
+img{
+border: 2px;
+border-color: rgb(0, 110, 255);
+}
+ 
+
+
+}
+</style>
+<div class="topo-site">
+    <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/7058115-design-de-logotipo-de-loja-de-musica-vetor.jpg" alt="Logo Ritmika" class="logo-topo">
+    <h1><center>RITMIKA</center></h1>
+    </div>
+    <h2><center>A melhor loja de MÚSICA do Brasil</center></h2>
+<header>
+<div>
+    <nav  class="menu-caixas">
+         
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="sobre.html">Sobre a empresa</a>
+    <a href="contato.html">Contato</a>
+    <a href="promocoes.html">Promoções</a>
+
+    </nav>
+       </div>
+    </header>
+       
+   <form action="#" method="post" class="form-simples">
+    <fieldset>
+        <legend><b>Contato</b></legend>
+
+        <label>Nome Completo</label><br>
+        <input type="text" name="nome" placeholder="Digite seu nome" required><br><br>
+
+        <label>Email</label><br>
+        <input type="email" name="email" placeholder="Digite seu email" required><br><br>
+
+        <label>Telefone</label><br>
+        <input type="tel" name="telefone" placeholder="(XX)XXXXX-XXXX" required><br><br>
+
+        <label>Assunto:</label><br>
+        <input list="sugestoes-palestras" name="palestras">
+        <datalist id="sugestoes-palestras">
+            <option value="Gostei da compra"></option>
+            <option value="Devolução"></option>
+            <option value="Dúvida"></option>
+        </datalist><br><br>
+    
+        <label>Mensagem</label><br>
+        <textarea name="observacao" rows="4"></textarea><br><br>      
+
+        <label>Nível de satisfação (0 a 10)</label><br>
+        <input type="range" min="0" max="10"><br><br>
+
+        <button type="submit">Enviar</button>
+    </fieldset>
+
+</form>
+<p>
+© 2026 Feito por: Samuel Alves, Fernando Ewerthon e Eduardo Poveda.
+</p>
+</body>
+</html>

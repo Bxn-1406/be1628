@@ -1,0 +1,411 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+background-image: url("https://img.freepik.com/vetores-gratis/fundo-branco-abstrato_23-2148833155.jpg?semt=ais_hybrid");
+background-size: 1000px 900px;
+ 
+}
+
+header{
+background:hsl(216, 100%, 52%);
+color:white;
+
+text-align:center;
+padding:30px;
+}
+
+nav{
+background:#084298;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+}
+
+nav li{
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+main{
+
+display:flex;
+}
+
+section{
+flex:3;
+padding:20px;
+}
+
+aside{
+flex:1;
+background:white;
+padding:20px;
+}
+
+article{
+background:white;
+padding:15px;
+margin-top:15px;
+border-left:5px solid #0c2e61;
+}
+
+section img{
+width:100%;
+margin-top:15px;
+}
+
+table{
+width:100%;
+
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ccc;
+}
+
+th{
+background:#062047;
+color:white;
+}
+
+th, td{
+padding:10px;
+}
+
+.galeria{
+display:flex;
+gap:10px;
+margin-top:20px;
+}
+
+.galeria img{
+width:200px;
+}
+
+footer{
+
+background:#212529;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.menu-caixas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.menu-caixas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    background: linear-gradient(45deg, rgb(4, 0, 241), rgb(90, 223, 247));
+    border-radius: 50px;
+}
+
+.menu-caixas a {
+    display: inline-block;
+    text-decoration: none;
+    color: #00177e;
+    background-color: #a3eaff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.menu-caixas a:hover {
+    background-color: #112a3b;
+}
+
+.topo-site {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(0, 19, 78);
+    padding: 50px;
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.logo-topo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgb(255, 255, 255);
+    box-shadow: 0 4px 8px rgba(3, 3, 3, 0.2);
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin: 0;
+    background: linear-gradient(45deg, rgb(22, 97, 184), rgb(255, 94, 0));
+    padding: 15px 30px;
+    border-radius: 12px;
+}
+
+.sobre-empresa {
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: 40px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-empresa h3 {
+    color: rgb(5, 49, 133);
+    font-family: "Arial", sans-serif;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.sobre-empresa h5 {
+    color: rgb(51, 51, 51) !important;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.jogos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 200px !important;
+    height: 200px !important;
+    object-fit: contain;
+    border-radius: 8px;
+    border: none !important;
+    display: block;
+}
+
+.card h2 {
+    color: #333333 !important;
+    font-size: 16px !important;
+    background-color: transparent !important;
+    padding: 0 !important;
+    margin-top: 15px !important;
+    letter-spacing: 0px !important;
+    line-height: 1.4 !important;
+    text-align: center;
+}
+
+.preco {
+    color: #2963a5 !important;
+    font-size: 22px !important;
+    font-weight: bold !important;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.botao-comprar {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff !important;
+    background-color: #27ae60;
+    padding: 10px 40px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    width: 80%;
+}
+
+.botao-comprar:hover {
+    background-color: #219150;
+}
+
+.jogos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.tag-desconto {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #e74c3c;
+    color: #ffffff !important;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    z-index: 10;
+}
+
+.card img {
+    width: 200px !important;
+    height: 200px !important;
+    object-fit: contain;
+    border-radius: 8px;
+    border: none !important;
+    display: block;
+}
+
+.card h2 {
+    color: #333333 !important;
+    font-size: 16px !important;
+    background-color: transparent !important;
+    padding: 0 !important;
+    margin-top: 15px !important;
+    letter-spacing: 0px !important;
+    line-height: 1.4 !important;
+    text-align: center;
+}
+
+.bloco-preco {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.valor-antigo {
+    color: #7f8c8d !important;
+    font-size: 14px !important;
+    text-decoration: line-through;
+    margin: 0;
+}
+
+.valor-atual {
+    color: #27ae60 !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+    margin: 5px 0 0 0;
+}
+
+.botao-comprar {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff !important;
+    background-color: #27ae60;
+    padding: 10px 40px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    width: 80%;
+}
+
+.botao-comprar:hover {
+    background-color: #219150;
+}
+
+.form-simples {
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.form-simples fieldset {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.form-simples input, 
+.form-simples textarea, 
+.form-simples button {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.form-simples button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
